@@ -1,4 +1,10 @@
+---
+name: langgraph
+description: Build and run LangGraph state graphs through the langchain-bridge MCP tools. Use when the user asks for a LangGraph graph, StateGraph, checkpointer, human-in-the-loop step or durable agent workflow. Before writing LangGraph code, fetch current docs with Context7 (library /websites/langchain_oss_python_langgraph). Deep Agents (built on LangGraph) go to the official langchain-skills plugin.
+---
 # /langgraph — LangGraph SDK Skill
+
+**Current docs first:** call Context7 `query-docs` with library `/websites/langchain_oss_python_langgraph` (resolved 2026-11-26, score 78.17) before writing code; for Deep Agents use `/websites/langchain_oss_python_deepagents` (score 73.14).
 
 You now have full access to the LangGraph SDK via MCP tools in the `langchain-bridge` server.
 

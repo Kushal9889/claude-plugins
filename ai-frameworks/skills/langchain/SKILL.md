@@ -1,4 +1,10 @@
+---
+name: langchain
+description: Run LangChain chains and agents through the langchain-bridge MCP tools. Use when the user asks to build, run or debug a LangChain chain, agent, prompt or retriever. Before writing LangChain code, fetch current docs with Context7 (library /websites/langchain_oss_python_langchain). For Deep Agents use the official langchain-skills plugin; for LangGraph graphs use the langgraph skill.
+---
 # /langchain — LangChain SDK Skill
+
+**Current docs first:** call Context7 `query-docs` with library `/websites/langchain_oss_python_langchain` (resolved 2026-11-26, score 68.04) before writing code; training data lags the API.
 
 You now have full access to the LangChain SDK via MCP tools in the `langchain-bridge` server.
 
